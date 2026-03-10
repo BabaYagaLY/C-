@@ -1,0 +1,833 @@
+[2026-01-30 15:57:14][INFO][Thread-5085589648687951849]Server started,listening on port 8888
+
+[2026-01-30 16:04:03][INFO][Thread-773667517310507001]Client handler thread started
+
+[2026-01-30 16:04:15][INFO][Thread-9075194284028664161]Client handler thread started
+
+[2026-01-30 16:04:26][INFO][Thread-773667517310507001]科比connected.
+
+[2026-01-30 16:04:41][INFO][Thread-9075194284028664161]乔丹connected.
+
+[2026-01-30 16:05:32][INFO][Thread-11605738040456826818]Client handler thread started
+
+[2026-01-30 16:05:38][INFO][Thread-11605738040456826818]詹姆斯connected.
+
+[2026-01-30 16:06:52][INFO][Thread-11605738040456826818]Processed private message from 詹姆斯 to 乔丹
+
+[2026-01-30 16:07:07][INFO][Thread-11605738040456826818]Sent user list to 詹姆斯
+
+[2026-01-30 16:27:18][INFO][Thread-773667517310507001]Received message: [16:27:18][科比]:1
+
+
+[2026-01-30 16:53:28][INFO][Thread-17771821789573504300]Server started,listening on port 8888
+
+[2026-01-30 16:53:42][INFO][Thread-5630059325219799425]Client handler thread started
+
+[2026-01-30 16:53:48][INFO][Thread-5667699952596394175]Client handler thread started
+
+[2026-01-30 16:53:54][INFO][Thread-6551908206734070883]Client handler thread started
+
+[2026-01-30 16:53:59][INFO][Thread-6551908206734070883]科比connected.
+
+[2026-01-30 16:54:09][INFO][Thread-5667699952596394175]乔丹connected.
+
+[2026-01-30 16:54:23][INFO][Thread-5667699952596394175]Received message: [16:54:23][乔丹]:詹姆斯
+
+
+[2026-01-30 16:54:42][INFO][Thread-5667699952596394175]Sent user list to 乔丹
+
+[2026-01-30 16:55:21][INFO][Thread-5630059325219799425]詹姆斯connected.
+
+[2026-01-30 16:55:31][INFO][Thread-5667699952596394175]Received message: [16:55:31][乔丹]:list
+
+
+[2026-01-30 16:55:37][INFO][Thread-5667699952596394175]Client乔丹disconnected
+
+[2026-01-30 16:55:37][INFO][Thread-5667699952596394175]Client handler thread exited for 乔丹
+
+[2026-01-30 16:55:58][INFO][Thread-6551908206734070883]Sent user list to 科比
+
+[2026-01-30 16:56:37][INFO][Thread-5667699952596394175]Client handler thread started
+
+[2026-01-30 16:56:45][INFO][Thread-5667699952596394175]乔丹connected.
+
+[2026-01-30 16:56:48][INFO][Thread-5667699952596394175]Received message: [16:56:48][乔丹]:我吊打
+
+
+[2026-01-30 16:56:59][INFO][Thread-6551908206734070883]Sent user list to 科比
+
+[2026-01-30 16:57:30][INFO][Thread-5667699952596394175]Sent user list to 乔丹
+
+[2026-01-30 16:57:42][INFO][Thread-5630059325219799425]Client詹姆斯disconnected
+
+[2026-01-30 16:58:03][INFO][Thread-14472880811577522511]Server started,listening on port 8888
+
+[2026-01-30 16:58:14][INFO][Thread-16352457165550986553]Client handler thread started
+
+[2026-01-30 16:58:34][INFO][Thread-16889323301019814676]Client handler thread started
+
+[2026-01-30 16:58:44][INFO][Thread-18247909007718708042]Client handler thread started
+
+[2026-01-30 16:58:46][INFO][Thread-16352457165550986553]乔丹connected.
+
+[2026-01-30 16:58:51][INFO][Thread-16889323301019814676]科比connected.
+
+[2026-01-30 16:58:58][INFO][Thread-18247909007718708042]詹姆斯connected.
+
+[2026-01-30 16:59:05][INFO][Thread-16352457165550986553]Sent user list to 乔丹
+
+[2026-01-30 16:59:21][INFO][Thread-16352457165550986553]Processed private message from 乔丹 to 詹姆斯
+
+[2026-01-30 16:59:30][INFO][Thread-16352457165550986553]Processed private message from 乔丹 to 乔丹
+
+[2026-01-30 17:05:32][INFO][Thread-16352457165550986553]Client乔丹disconnected
+
+[2026-01-30 18:05:44][INFO][Thread-3966543028466730244]Server started,listening on port 8888
+
+[2026-01-30 18:06:18][INFO][Thread-11410270260329840614]Client handler thread started
+
+[2026-01-30 18:06:26][INFO][Thread-11410270260329840614]詹姆斯connected.
+
+[2026-01-30 18:06:38][INFO][Thread-6518690356130881622]Client handler thread started
+
+[2026-01-30 18:06:43][INFO][Thread-6518690356130881622]科比connected.
+
+[2026-01-30 18:06:55][INFO][Thread-16027292834971834370]Client handler thread started
+
+[2026-01-30 18:07:00][INFO][Thread-16027292834971834370]乔丹connected.
+
+[2026-01-30 18:08:08][INFO][Thread-11410270260329840614]Sent user list to 詹姆斯
+
+[2026-01-30 18:08:13][INFO][Thread-11410270260329840614]Received message: [18:08:13][詹姆斯]:nihao
+
+
+[2026-01-30 18:09:10][INFO][Thread-11410270260329840614]Received message: [18:09:10][詹姆斯]:sendfile 乔丹 ftp_test.txt
+
+
+[2026-01-30 18:10:15][INFO][Thread-11410270260329840614]Received message: [18:10:15][詹姆斯]:三维
+
+
+[2026-01-30 18:10:18][INFO][Thread-11410270260329840614]Received message: [18:10:18][詹姆斯]:二点五的
+
+
+[2026-01-30 18:10:18][INFO][Thread-11410270260329840614]Client詹姆斯disconnected
+
+[2026-01-30 18:10:18][INFO][Thread-11410270260329840614]Client handler thread exited for 詹姆斯
+
+[2026-01-30 18:11:28][INFO][Thread-11410270260329840614]Client handler thread started
+
+[2026-01-30 18:11:37][INFO][Thread-11410270260329840614]詹姆斯connected.
+
+[2026-01-30 18:11:39][INFO][Thread-11410270260329840614]Received message: [18:11:39][詹姆斯]:我的
+
+
+[2026-01-30 18:11:41][INFO][Thread-11410270260329840614]Received message: [18:11:41][詹姆斯]:额外大王
+
+
+[2026-01-30 18:11:43][INFO][Thread-11410270260329840614]Received message: [18:11:43][詹姆斯]:文档
+
+
+[2026-01-30 18:13:49][INFO][Thread-11410270260329840614]Received message: [18:13:49][詹姆斯]:jk
+
+
+[2026-01-30 18:17:04][INFO][Thread-6518690356130881622]Received message: [18:17:04][科比]:der
+
+
+[2026-01-30 18:17:05][INFO][Thread-6518690356130881622]Received message: [18:17:05][科比]:gtfr
+
+
+[2026-01-30 18:59:45][INFO][Thread-11410270260329840614]Client詹姆斯disconnected
+
+[2026-01-30 18:59:45][INFO][Thread-11410270260329840614]Client handler thread exited for 詹姆斯
+
+[2026-01-30 18:59:46][INFO][Thread-6518690356130881622]Client科比disconnected
+
+[2026-01-30 18:59:46][INFO][Thread-6518690356130881622]Client handler thread exited for 科比
+
+[2026-01-30 18:59:46][INFO][Thread-16027292834971834370]Client乔丹disconnected
+
+[2026-01-30 19:00:55][INFO][Thread-15027935959169156603]Server started,listening on port 8888
+
+[2026-01-30 19:04:16][INFO][Thread-1372958121720130572]Client handler thread started
+
+[2026-01-30 19:04:25][INFO][Thread-1372958121720130572]乔丹connected.
+
+[2026-01-30 19:04:28][INFO][Thread-1372958121720130572]Received message: [19:04:28][乔丹]:q
+
+
+[2026-01-30 19:04:29][INFO][Thread-1372958121720130572]Received message: [19:04:29][乔丹]:q
+
+
+[2026-01-30 19:04:37][INFO][Thread-1372958121720130572]Received message: [19:04:37][乔丹]:去
+
+
+[2026-01-30 19:04:38][INFO][Thread-1372958121720130572]Received message: [19:04:38][乔丹]:1
+
+
+[2026-01-30 19:04:49][INFO][Thread-1372958121720130572]Client乔丹disconnected
+
+[2026-01-30 19:04:49][INFO][Thread-1372958121720130572]Client handler thread exited for 乔丹
+
+[2026-01-30 19:05:24][INFO][Thread-1372958121720130572]Client handler thread started
+
+[2026-01-30 19:05:31][INFO][Thread-1372958121720130572]乔丹connected.
+
+[2026-01-30 19:05:34][INFO][Thread-1372958121720130572]Received message: [19:05:34][乔丹]:我是
+
+
+[2026-01-30 19:05:35][INFO][Thread-1372958121720130572]Received message: [19:05:35][乔丹]:我是
+
+
+[2026-01-30 19:05:38][INFO][Thread-1372958121720130572]Received message: [19:05:38][乔丹]:我是
+
+
+[2026-01-30 19:05:49][INFO][Thread-1372958121720130572]Sent user list to 乔丹
+
+[2026-01-30 19:05:57][INFO][Thread-1372958121720130572]Sent user list to 乔丹
+
+[2026-01-30 19:06:07][INFO][Thread-1372958121720130572]Received message: [19:06:07][乔丹]:1
+
+
+[2026-01-30 19:06:08][INFO][Thread-1372958121720130572]Received message: [19:06:08][乔丹]:1
+
+
+[2026-01-30 19:06:08][INFO][Thread-1372958121720130572]Received message: [19:06:08][乔丹]:1
+
+
+[2026-01-30 19:06:09][INFO][Thread-1372958121720130572]Received message: [19:06:09][乔丹]:1
+
+
+[2026-01-30 19:11:31][INFO][Thread-1372958121720130572]Client乔丹disconnected
+
+[2026-01-30 19:11:31][INFO][Thread-1372958121720130572]Client handler thread exited for 乔丹
+
+[2026-01-30 19:24:10][INFO][Thread-1372958121720130572]Client handler thread started
+
+[2026-01-30 19:24:21][INFO][Thread-1372958121720130572]乔丹connected.
+
+[2026-01-30 19:24:23][INFO][Thread-1372958121720130572]Received message: [19:24:23][乔丹]:12
+
+
+[2026-01-30 19:24:24][INFO][Thread-1372958121720130572]Received message: [19:24:24][乔丹]:12
+
+
+[2026-01-30 19:24:25][INFO][Thread-1372958121720130572]Received message: [19:24:25][乔丹]:12
+
+
+[2026-01-30 19:24:26][INFO][Thread-1372958121720130572]Received message: [19:24:26][乔丹]:12
+
+
+[2026-01-30 19:24:27][INFO][Thread-1372958121720130572]Received message: [19:24:27][乔丹]:32
+
+
+[2026-01-30 19:24:27][INFO][Thread-1372958121720130572]Client乔丹disconnected
+
+[2026-01-30 19:24:27][INFO][Thread-1372958121720130572]Client handler thread exited for 乔丹
+
+[2026-01-30 19:40:21][INFO][Thread-1877416233571213591]Server started,listening on port 8888
+
+[2026-01-30 19:40:32][INFO][Thread-484215465458090073]Client handler thread started
+
+[2026-01-30 19:40:41][INFO][Thread-484215465458090073]乔丹connected.
+
+[2026-01-30 19:40:44][INFO][Thread-484215465458090073]Received message: [19:40:44][乔丹]:请问
+
+
+[2026-01-30 19:40:46][INFO][Thread-484215465458090073]Received message: [19:40:46][乔丹]:为
+
+
+[2026-01-30 19:40:48][INFO][Thread-484215465458090073]Received message: [19:40:48][乔丹]:文档
+
+
+[2026-01-30 19:53:11][INFO][Thread-484215465458090073]Client乔丹disconnected
+
+[2026-01-30 19:53:11][INFO][Thread-484215465458090073]Client handler thread exited for 乔丹
+
+[2026-01-30 19:53:23][INFO][Thread-484215465458090073]Client handler thread started
+
+[2026-01-30 19:53:29][INFO][Thread-484215465458090073]詹姆斯connected.
+
+[2026-01-30 19:53:34][INFO][Thread-484215465458090073]Received message: [19:53:34][詹姆斯]:我
+
+
+[2026-01-30 19:53:41][INFO][Thread-484215465458090073]Client詹姆斯disconnected
+
+[2026-01-30 19:53:41][INFO][Thread-484215465458090073]Client handler thread exited for 詹姆斯
+
+[2026-01-30 19:55:42][INFO][Thread-484215465458090073]Client handler thread started
+
+[2026-01-30 19:56:14][INFO][Thread-484215465458090073]乔丹connected.
+
+[2026-01-30 19:56:16][INFO][Thread-484215465458090073]Received message: [19:56:16][乔丹]:12
+
+
+[2026-01-30 19:56:18][INFO][Thread-484215465458090073]Received message: [19:56:18][乔丹]:12
+
+
+[2026-01-30 19:56:20][INFO][Thread-484215465458090073]Received message: [19:56:20][乔丹]:12
+
+
+[2026-01-30 19:56:21][INFO][Thread-484215465458090073]Received message: [19:56:21][乔丹]:12
+
+
+[2026-01-30 19:56:22][INFO][Thread-484215465458090073]Received message: [19:56:22][乔丹]:12
+
+
+[2026-01-30 19:56:25][INFO][Thread-484215465458090073]Received message: [19:56:25][乔丹]:12
+
+
+[2026-01-30 19:56:30][INFO][Thread-484215465458090073]Client乔丹disconnected
+
+[2026-01-30 19:56:30][INFO][Thread-484215465458090073]Client handler thread exited for 乔丹
+
+[2026-01-30 19:56:52][INFO][Thread-484215465458090073]Client handler thread started
+
+[2026-01-30 19:56:59][INFO][Thread-18251166953584668283]Client handler thread started
+
+[2026-01-30 19:57:06][INFO][Thread-18251166953584668283]乔丹connected.
+
+[2026-01-30 19:57:17][INFO][Thread-18251166953584668283]Received message: [19:57:17][乔丹]:乔丹
+
+
+[2026-01-30 19:57:21][INFO][Thread-18251166953584668283]Received message: [19:57:21][乔丹]:缺失
+
+
+[2026-01-30 19:57:24][INFO][Thread-18251166953584668283]Received message: [19:57:24][乔丹]:1是的
+
+
+[2026-01-30 19:57:33][INFO][Thread-484215465458090073]仿佛是connected.
+
+[2026-01-30 19:57:39][INFO][Thread-484215465458090073]Received message: [19:57:39][仿佛是]:u韩国JFK
+
+
+[2026-01-30 19:57:42][INFO][Thread-484215465458090073]Received message: [19:57:42][仿佛是]:过人
+
+
+[2026-01-30 19:58:00][INFO][Thread-484215465458090073]Client仿佛是disconnected
+
+[2026-01-30 19:58:00][INFO][Thread-484215465458090073]Client handler thread exited for 仿佛是
+
+[2026-01-30 19:58:03][INFO][Thread-18251166953584668283]Client乔丹disconnected
+
+[2026-01-30 19:58:03][INFO][Thread-18251166953584668283]Client handler thread exited for 乔丹
+
+[2026-01-30 20:00:18][INFO][Thread-18251166953584668283]Client handler thread started
+
+[2026-01-30 20:00:22][INFO][Thread-18251166953584668283]wsxswconnected.
+
+[2026-01-30 20:00:23][INFO][Thread-18251166953584668283]Received message: [20:00:23][wsxsw]:fsf
+
+
+[2026-01-30 20:00:26][INFO][Thread-18251166953584668283]Received message: [20:00:26][wsxsw]:fesgs
+
+
+[2026-01-30 20:00:27][INFO][Thread-18251166953584668283]Received message: [20:00:27][wsxsw]:efs
+
+
+[2026-01-30 20:01:55][INFO][Thread-18251166953584668283]Clientwsxswdisconnected
+
+[2026-01-30 20:01:55][INFO][Thread-18251166953584668283]Client handler thread exited for wsxsw
+
+[2026-01-30 20:02:02][INFO][Thread-18251166953584668283]Client handler thread started
+
+[2026-01-30 20:02:14][INFO][Thread-18251166953584668283]詹姆斯connected.
+
+[2026-01-30 20:03:17][INFO][Thread-18251166953584668283]Received message: [20:03:17][詹姆斯]:我是
+
+
+[2026-01-30 20:04:30][INFO][Thread-18251166953584668283]Received message: [20:04:30][詹姆斯]:二恶
+
+
+[2026-01-30 20:05:12][INFO][Thread-18251166953584668283]Received message: [20:05:12][詹姆斯]:跳过
+
+
+[2026-01-30 20:05:19][INFO][Thread-18251166953584668283]Received message: [20:05:19][詹姆斯]:天天
+
+
+[2026-01-30 20:05:28][INFO][Thread-18251166953584668283]Client詹姆斯disconnected
+
+[2026-01-30 20:05:28][INFO][Thread-18251166953584668283]Client handler thread exited for 詹姆斯
+
+[2026-01-30 20:06:09][INFO][Thread-18251166953584668283]Client handler thread started
+
+[2026-01-30 20:06:13][INFO][Thread-18251166953584668283]詹姆斯connected.
+
+[2026-01-30 20:06:22][INFO][Thread-18251166953584668283]Received message: [20:06:22][詹姆斯]:是的
+
+
+[2026-01-30 20:07:42][INFO][Thread-18251166953584668283]Received message: [20:07:42][詹姆斯]:惹
+
+
+[2026-01-30 20:16:24][INFO][Thread-18251166953584668283]Client詹姆斯disconnected
+
+[2026-01-30 20:16:24][INFO][Thread-18251166953584668283]Client handler thread exited for 詹姆斯
+
+[2026-01-30 20:17:44][INFO][Thread-18251166953584668283]Client handler thread started
+
+[2026-01-30 20:17:51][INFO][Thread-18251166953584668283]詹姆斯connected.
+
+[2026-01-30 20:17:53][INFO][Thread-18251166953584668283]Received message: [20:17:53][詹姆斯]:缺失
+
+
+[2026-01-30 20:17:55][INFO][Thread-18251166953584668283]Received message: [20:17:55][詹姆斯]:申请
+
+
+[2026-01-30 20:17:59][INFO][Thread-18251166953584668283]Received message: [20:17:59][詹姆斯]:文档
+
+
+[2026-01-30 20:18:01][INFO][Thread-18251166953584668283]Received message: [20:18:01][詹姆斯]:十七岁
+
+
+[2026-01-30 20:18:02][INFO][Thread-18251166953584668283]Received message: [20:18:02][詹姆斯]:文档
+
+
+[2026-01-30 20:25:49][INFO][Thread-18251166953584668283]Client詹姆斯disconnected
+
+[2026-01-30 20:25:49][INFO][Thread-18251166953584668283]Client handler thread exited for 詹姆斯
+
+[2026-01-30 20:26:26][INFO][Thread-18251166953584668283]Client handler thread started
+
+[2026-01-30 20:26:28][INFO][Thread-18251166953584668283]connected.
+
+[2026-01-30 20:26:28][INFO][Thread-18251166953584668283]Received message: [20:26:28][]:詹姆斯
+
+
+[2026-01-30 20:26:34][INFO][Thread-18251166953584668283]Received message: [20:26:34][]:
+
+
+[2026-01-30 20:26:34][INFO][Thread-18251166953584668283]Received message: [20:26:34][]:是
+
+
+[2026-01-30 20:26:35][INFO][Thread-18251166953584668283]Received message: [20:26:35][]:
+
+
+[2026-01-30 20:26:35][INFO][Thread-18251166953584668283]Received message: [20:26:35][]:飒飒
+
+
+[2026-01-30 20:26:37][INFO][Thread-18251166953584668283]Received message: [20:26:37][]:
+
+
+[2026-01-30 20:26:37][INFO][Thread-18251166953584668283]Received message: [20:26:37][]:是的哇
+
+
+[2026-01-30 20:33:44][INFO][Thread-18251166953584668283]Clientdisconnected
+
+[2026-01-30 20:33:44][INFO][Thread-18251166953584668283]Client handler thread exited for 
+
+[2026-01-30 20:33:50][INFO][Thread-18251166953584668283]Client handler thread started
+
+[2026-01-30 20:33:52][INFO][Thread-18251166953584668283]三维
+connected.
+
+[2026-01-30 20:33:55][INFO][Thread-18251166953584668283]Received message: [20:33:55][三维
+]:我的娃
+
+
+
+[2026-01-30 20:33:59][INFO][Thread-18251166953584668283]Received message: [20:33:59][三维
+]:的
+
+
+
+[2026-01-30 20:34:03][INFO][Thread-18251166953584668283]Received message: [20:34:03][三维
+]:二点fe额外
+
+
+
+[2026-01-30 20:34:04][INFO][Thread-18251166953584668283]Received message: [20:34:04][三维
+]:额外
+
+
+
+[2026-01-30 20:34:10][INFO][Thread-18251166953584668283]Client三维
+disconnected
+
+[2026-01-30 20:34:10][INFO][Thread-18251166953584668283]Client handler thread exited for 三维
+
+
+[2026-01-30 20:40:02][INFO][Thread-18251166953584668283]Client handler thread started
+
+[2026-01-30 20:40:05][INFO][Thread-18251166953584668283]陆毅
+connected.
+
+[2026-01-30 20:40:07][INFO][Thread-18251166953584668283]Received message: [20:40:07][陆毅
+]:文档·1
+
+
+
+[2026-01-30 20:40:08][INFO][Thread-18251166953584668283]Received message: [20:40:08][陆毅
+]:文档
+
+
+
+[2026-01-30 20:40:10][INFO][Thread-18251166953584668283]Received message: [20:40:10][陆毅
+]:文档
+
+
+
+[2026-01-30 20:40:11][INFO][Thread-18251166953584668283]Received message: [20:40:11][陆毅
+]:而我方单位v发2
+
+
+
+[2026-01-30 20:40:13][INFO][Thread-18251166953584668283]Received message: [20:40:13][陆毅
+]:俄方微风
+
+
+
+[2026-01-30 20:40:13][INFO][Thread-18251166953584668283]Received message: [20:40:13][陆毅
+]:
+
+
+
+[2026-01-30 20:40:16][INFO][Thread-18251166953584668283]Received message: [20:40:16][陆毅
+]:efd
+
+
+
+[2026-01-30 20:41:44][INFO][Thread-18251166953584668283]Client陆毅
+disconnected
+
+[2026-01-30 20:41:44][INFO][Thread-18251166953584668283]Client handler thread exited for 陆毅
+
+
+[2026-01-30 20:41:55][INFO][Thread-18251166953584668283]Client handler thread started
+
+[2026-01-30 20:41:58][INFO][Thread-18251166953584668283]请问
+connected.
+
+[2026-01-30 20:42:00][INFO][Thread-18251166953584668283]Received message: [20:42:00][请问
+]:定位
+
+
+
+[2026-01-30 20:42:02][INFO][Thread-18251166953584668283]Received message: [20:42:02][请问
+]:的期望
+
+
+
+[2026-01-30 20:42:03][INFO][Thread-18251166953584668283]Received message: [20:42:03][请问
+]:定位
+
+
+
+[2026-01-30 20:42:05][INFO][Thread-18251166953584668283]Client请问
+disconnected
+
+[2026-01-30 20:42:05][INFO][Thread-18251166953584668283]Client handler thread exited for 请问
+
+
+[2026-01-30 20:42:17][INFO][Thread-18251166953584668283]Client handler thread started
+
+[2026-01-30 20:42:21][INFO][Thread-18251166953584668283]詹姆斯
+connected.
+
+[2026-01-30 20:42:22][INFO][Thread-18251166953584668283]Received message: [20:42:22][詹姆斯
+]:1
+
+
+
+[2026-01-30 20:42:23][INFO][Thread-18251166953584668283]Received message: [20:42:23][詹姆斯
+]:2
+
+
+
+[2026-01-30 20:42:24][INFO][Thread-18251166953584668283]Received message: [20:42:24][詹姆斯
+]:3
+
+
+
+[2026-01-30 20:42:25][INFO][Thread-18251166953584668283]Received message: [20:42:25][詹姆斯
+]:4
+
+
+
+[2026-01-30 20:43:37][INFO][Thread-18251166953584668283]Client詹姆斯
+disconnected
+
+[2026-01-30 20:43:37][INFO][Thread-18251166953584668283]Client handler thread exited for 詹姆斯
+
+
+[2026-01-30 20:44:07][INFO][Thread-18251166953584668283]Client handler thread started
+
+[2026-01-30 20:44:12][INFO][Thread-18251166953584668283]詹姆斯
+connected.
+
+[2026-01-30 20:44:16][INFO][Thread-18251166953584668283]Received message: [20:44:16][詹姆斯
+]:读取
+
+
+
+[2026-01-30 20:44:19][INFO][Thread-18251166953584668283]Received message: [20:44:19][詹姆斯
+]:的
+
+
+
+[2026-01-30 20:44:22][INFO][Thread-18251166953584668283]Received message: [20:44:22][詹姆斯
+]:ef润肤乳
+
+
+
+[2026-01-30 20:44:24][INFO][Thread-18251166953584668283]Received message: [20:44:24][詹姆斯
+]:热风
+
+
+
+[2026-01-30 20:47:29][INFO][Thread-18251166953584668283]Client詹姆斯
+disconnected
+
+[2026-01-30 20:47:29][INFO][Thread-18251166953584668283]Client handler thread exited for 詹姆斯
+
+
+[2026-01-30 20:47:38][INFO][Thread-18251166953584668283]Client handler thread started
+
+[2026-01-30 20:47:46][INFO][Thread-18251166953584668283]詹姆斯connected.
+
+[2026-01-30 20:47:49][INFO][Thread-18251166953584668283]Received message: [20:47:49][詹姆斯]:我
+
+
+[2026-01-30 20:47:52][INFO][Thread-18251166953584668283]Received message: [20:47:52][詹姆斯]:能不能
+
+
+[2026-01-30 20:47:56][INFO][Thread-18251166953584668283]Received message: [20:47:56][詹姆斯]:能不能’
+
+
+[2026-01-30 20:50:27][INFO][Thread-18251166953584668283]Client詹姆斯disconnected
+
+[2026-01-30 20:50:27][INFO][Thread-18251166953584668283]Client handler thread exited for 詹姆斯
+
+[2026-01-30 20:50:32][INFO][Thread-18251166953584668283]Client handler thread started
+
+[2026-01-30 20:50:36][INFO][Thread-18251166953584668283]詹姆斯
+connected.
+
+[2026-01-30 20:50:39][INFO][Thread-18251166953584668283]Received message: [20:50:39][詹姆斯
+]:收到
+
+
+
+[2026-01-30 20:50:40][INFO][Thread-18251166953584668283]Received message: [20:50:40][詹姆斯
+]:定位
+
+
+
+[2026-01-30 20:50:41][INFO][Thread-18251166953584668283]Received message: [20:50:41][詹姆斯
+]:定位
+
+
+
+[2026-01-30 20:50:44][INFO][Thread-18251166953584668283]Received message: [20:50:44][詹姆斯
+]:二分d1de
+
+
+
+[2026-01-30 20:50:45][INFO][Thread-18251166953584668283]Received message: [20:50:45][詹姆斯
+]:二分
+
+
+
+[2026-01-30 20:50:47][INFO][Thread-18251166953584668283]Received message: [20:50:47][詹姆斯
+]:而奋斗
+
+
+
+[2026-01-30 20:50:48][INFO][Thread-18251166953584668283]Received message: [20:50:48][詹姆斯
+]:二分2
+
+
+
+[2026-01-30 20:50:49][INFO][Thread-18251166953584668283]Received message: [20:50:49][詹姆斯
+]:二分
+
+
+
+[2026-01-31 18:26:25][INFO][Thread-15372372487949130622]Server started on port 8888
+
+[2026-01-31 18:26:35][INFO][Thread-15372372487949130622]New connection fd=5
+
+[2026-01-31 18:26:35][INFO][Thread-4224657950510387245]Client thread started fd=5
+
+[2026-01-31 18:27:15][INFO][Thread-4224657950510387245]User login: 詹姆斯
+
+[2026-01-31 18:27:26][INFO][Thread-15372372487949130622]New connection fd=6
+
+[2026-01-31 18:27:26][INFO][Thread-11929585787776386385]Client thread started fd=6
+
+[2026-01-31 18:27:31][INFO][Thread-11929585787776386385]User login: 科比·
+
+[2026-01-31 18:27:38][INFO][Thread-15372372487949130622]New connection fd=7
+
+[2026-01-31 18:27:38][INFO][Thread-1211359255846726220]Client thread started fd=7
+
+[2026-01-31 18:27:43][INFO][Thread-1211359255846726220]User login: 乔丹
+
+[2026-01-31 18:27:50][INFO][Thread-1211359255846726220]Msg from 乔丹: 我是goat
+
+[2026-01-31 18:28:00][INFO][Thread-1211359255846726220]Msg from 乔丹: 你是谁
+
+[2026-01-31 18:28:02][INFO][Thread-1211359255846726220]Msg from 乔丹: 杀杀杀·
+
+[2026-01-31 18:28:18][INFO][Thread-4224657950510387245]詹姆斯 requested /list
+
+[2026-01-31 18:28:44][INFO][Thread-4224657950510387245]Private: 詹姆斯 -> 科比
+
+[2026-01-31 18:29:02][INFO][Thread-4224657950510387245]Private: 詹姆斯 -> 科比.
+
+[2026-01-31 18:29:40][INFO][Thread-4224657950510387245]Private: 詹姆斯 -> 詹姆斯
+
+[2026-01-31 18:30:11][INFO][Thread-4224657950510387245]Private: 詹姆斯 -> 乔丹
+
+[2026-01-31 18:30:22][INFO][Thread-4224657950510387245]Msg from 詹姆斯: 硕士
+
+[2026-01-31 18:34:28][INFO][Thread-4224657950510387245]Sendfile from 詹姆斯 to 乔丹
+
+[2026-01-31 18:34:28][INFO][Thread-4224657950510387245]File transfer start: 詹姆斯 file=ftp_test.txt size=45
+
+[2026-01-31 18:34:28][INFO][Thread-4224657950510387245]File transfer finished
+
+[2026-01-31 18:34:51][INFO][Thread-4224657950510387245]Sendfile from 詹姆斯 to 乔丹
+
+[2026-01-31 18:34:51][INFO][Thread-4224657950510387245]File transfer start: 詹姆斯 file=ftp_test.txt size=45
+
+[2026-01-31 18:34:51][INFO][Thread-4224657950510387245]File transfer finished
+
+[2026-01-31 18:35:10][INFO][Thread-4224657950510387245]Msg from 詹姆斯: /sendall ftp_test.txt 45
+
+[2026-01-31 18:35:10][INFO][Thread-4224657950510387245]Msg from 詹姆斯: 此文件用于测试ftp的上传与下载！
+
+[2026-01-31 18:35:32][INFO][Thread-4224657950510387245]Msg from 詹姆斯: /sendall ftp_test.txt 45
+
+[2026-01-31 18:35:32][INFO][Thread-4224657950510387245]Msg from 詹姆斯: 此文件用于测试ftp的上传与下载！
+
+[2026-01-31 18:36:03][INFO][Thread-4224657950510387245]Msg from 詹姆斯: /sendall ftp_test.txt 45
+
+[2026-01-31 18:36:03][INFO][Thread-4224657950510387245]Msg from 詹姆斯: 此文件用于测试ftp的上传与下载！
+
+[2026-01-31 18:36:39][INFO][Thread-4224657950510387245]Msg from 詹姆斯: /sendall ftp_test.txt 45
+
+[2026-01-31 18:36:39][INFO][Thread-4224657950510387245]Msg from 詹姆斯: 此文件用于测试ftp的上传与下载！
+
+[2026-01-31 18:48:24][INFO][Thread-4224657950510387245]Sendfile from 詹姆斯 to 乔丹
+
+[2026-01-31 18:48:24][INFO][Thread-4224657950510387245]File transfer start: 詹姆斯 file=ftp_test.txt size=45
+
+[2026-01-31 18:48:24][INFO][Thread-4224657950510387245]File transfer finished
+
+[2026-01-31 18:49:23][INFO][Thread-4224657950510387245]Client disconnected: 詹姆斯
+
+[2026-01-31 18:49:25][INFO][Thread-11929585787776386385]Client disconnected: 科比·
+
+[2026-01-31 18:49:26][INFO][Thread-1211359255846726220]Client disconnected: 乔丹
+
+[2026-01-31 19:14:31][INFO][Thread-15372372487949130622]New connection fd=8
+
+[2026-01-31 19:14:31][INFO][Thread-1211359255846726220]Client thread started fd=8
+
+[2026-01-31 19:14:46][INFO][Thread-15372372487949130622]New connection fd=5
+
+[2026-01-31 19:14:46][INFO][Thread-11929585787776386385]Client thread started fd=5
+
+[2026-01-31 19:15:05][INFO][Thread-1211359255846726220]User login: 科比
+
+[2026-01-31 19:15:12][INFO][Thread-11929585787776386385]User login: 乔丹
+
+[2026-01-31 19:15:35][INFO][Thread-11929585787776386385]Msg from 乔丹: sendfile 科比 ftp_test.txt
+
+[2026-01-31 19:16:13][INFO][Thread-11929585787776386385]Sendfile from 乔丹 to 科比
+
+[2026-01-31 19:16:13][INFO][Thread-11929585787776386385]File transfer start: 乔丹 file=ftp_test.txt size=45
+
+[2026-01-31 19:16:13][INFO][Thread-11929585787776386385]File transfer finished
+
+[2026-01-31 19:40:23][INFO][Thread-11929585787776386385]Client disconnected: 乔丹
+
+[2026-01-31 19:40:23][INFO][Thread-1211359255846726220]Client disconnected: 科比
+
+[2026-01-31 19:40:36][INFO][Thread-14972265598209062606]Server started on port 8888
+
+[2026-01-31 19:41:09][INFO][Thread-14972265598209062606]New connection fd=5
+
+[2026-01-31 19:41:09][INFO][Thread-10825740877357286618]Client thread started fd=5
+
+[2026-01-31 19:41:13][INFO][Thread-14972265598209062606]New connection fd=6
+
+[2026-01-31 19:41:13][INFO][Thread-17343988748698263390]Client thread started fd=6
+
+[2026-01-31 19:41:26][INFO][Thread-10825740877357286618]User login: user02
+
+[2026-01-31 19:41:36][INFO][Thread-17343988748698263390]User login: user01
+
+[2026-01-31 19:42:31][INFO][Thread-10825740877357286618]Sendfile from user02 to user01
+
+[2026-01-31 19:42:31][INFO][Thread-10825740877357286618]File transfer start: user02 file=test01.txt size=45
+
+[2026-01-31 19:42:31][INFO][Thread-10825740877357286618]File transfer finished
+
+[2026-01-31 19:43:01][INFO][Thread-14972265598209062606]New connection fd=7
+
+[2026-01-31 19:43:01][INFO][Thread-16261717545465036139]Client thread started fd=7
+
+[2026-01-31 19:43:08][INFO][Thread-16261717545465036139]User login: user03
+
+[2026-01-31 19:43:14][INFO][Thread-16261717545465036139]user03 requested /list
+
+[2026-01-31 19:43:43][INFO][Thread-10825740877357286618]Msg from user02: /sendall test01.txt 45
+
+[2026-01-31 19:43:43][INFO][Thread-10825740877357286618]Msg from user02: 此文件用于测试ftp的上传与下载！
+
+[2026-01-31 19:43:52][INFO][Thread-10825740877357286618]Client disconnected: user02
+
+[2026-01-31 19:43:52][INFO][Thread-17343988748698263390]Client disconnected: user01
+
+[2026-01-31 19:43:53][INFO][Thread-16261717545465036139]Client disconnected: user03
+
+[2026-01-31 19:53:25][INFO][Thread-4679406776283459747]Server started on port 8888
+
+[2026-01-31 19:53:45][INFO][Thread-4679406776283459747]New connection fd=5
+
+[2026-01-31 19:53:45][INFO][Thread-13620140463022593632]Client thread started fd=5
+
+[2026-01-31 19:53:57][INFO][Thread-4679406776283459747]New connection fd=6
+
+[2026-01-31 19:53:57][INFO][Thread-1764258607864153000]Client thread started fd=6
+
+[2026-01-31 19:54:01][INFO][Thread-4679406776283459747]New connection fd=7
+
+[2026-01-31 19:54:01][INFO][Thread-14153259499153106357]Client thread started fd=7
+
+[2026-01-31 19:54:07][INFO][Thread-14153259499153106357]User login: user01
+
+[2026-01-31 19:54:16][INFO][Thread-1764258607864153000]User login: user02
+
+[2026-01-31 19:54:22][INFO][Thread-13620140463022593632]User login: use01
+
+[2026-01-31 19:54:50][INFO][Thread-1764258607864153000]Sendall from user02 file=test01.txt
+
+[2026-01-31 19:54:50][INFO][Thread-1764258607864153000]File transfer start: user02 file=test01.txt size=45
+
+[2026-01-31 19:54:50][INFO][Thread-1764258607864153000]File transfer finished
+
+[2026-01-31 19:55:01][INFO][Thread-14153259499153106357]Client disconnected: user01
+
+[2026-01-31 19:55:02][INFO][Thread-13620140463022593632]Client disconnected: use01
+
+[2026-01-31 19:55:15][INFO][Thread-4679406776283459747]New connection fd=8
+
+[2026-01-31 19:55:15][INFO][Thread-13620140463022593632]Client thread started fd=8
+
+[2026-01-31 19:55:28][INFO][Thread-4679406776283459747]New connection fd=5
+
+[2026-01-31 19:55:28][INFO][Thread-14153259499153106357]Client thread started fd=5
+
+[2026-01-31 19:56:06][INFO][Thread-14153259499153106357]User login: use01
+
+[2026-01-31 19:56:16][INFO][Thread-1764258607864153000]Sendall from user02 file=test01.txt
+
+[2026-01-31 19:56:16][INFO][Thread-1764258607864153000]File transfer start: user02 file=test01.txt size=45
+
+[2026-01-31 19:56:16][INFO][Thread-1764258607864153000]File transfer finished
+
+[2026-01-31 19:56:25][INFO][Thread-14153259499153106357]Client disconnected: use01
+
+[2026-01-31 19:56:25][INFO][Thread-13620140463022593632]User login: Guest
+
